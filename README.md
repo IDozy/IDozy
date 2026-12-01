@@ -1,9 +1,15 @@
-<h1 align="center">Hi, I'm Alex Huatay</h1>
-<p align="center"><b>Full Stack Developer · AI & Robotics · Game Development</b></p>
-<p align="center">Cajamarca, Peru</p>
+<h1 align="center">Hi, I'm Alex Huatay 👋</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,100:2563eb&amp;height=120&amp;section=header&amp;text=From%20ideas%20to%20reality&amp;fontSize=30&amp;fontColor=ffffff" alt="From ideas to reality" />
+  <b>Full Stack Developer</b> · <b>AI & Robotics</b> · <b>Game Development</b>
+</p>
+
+<p align="center">
+  Cajamarca, Peru 🇵🇪
+</p>
+
+<p align="center">
+  Passionate about software architecture, intelligent systems and interactive experiences.
 </p>
 
 ## About me
