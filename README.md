@@ -1,20 +1,18 @@
-<h1 align="center">Hi, I'm Alex Huatay 👋</h1>
+<h1 align="center">Hi, I'm Alex Huatay</h1>
 
 <p align="center">
   <b>Full Stack Developer</b> · <b>AI & Robotics</b> · <b>Game Development</b>
 </p>
 
-<p align="center">
-  Cajamarca, Peru 🇵🇪
-</p>
+<p align="center">Cajamarca, Peru 🇵🇪</p>
 
 <p align="center">
-  Passionate about software architecture, intelligent systems and interactive experiences.
+  <i>Turning ideas into reality through technology.</i>
 </p>
 
 ## About me
 
-I'm a self-taught software developer passionate about building useful products, exploring artificial intelligence and creating interactive experiences. I enjoy combining software engineering, creativity and hardware.
+I'm a self-taught software developer passionate about building useful products, exploring artificial intelligence and creating interactive experiences.
 
 - Software architecture: Clean Architecture, Hexagonal Architecture and DDD.
 - Exploring embedded systems, intelligent assistants and game development.
