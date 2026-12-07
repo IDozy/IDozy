@@ -74,7 +74,9 @@ Desarrollador de software autodidacta, bachiller en Ingeniería de Sistemas, int
 
 [Consultar actividad de GitHub](https://github.com/IDozy?tab=overview#js-contribution-activity).
 
-<!-- La gráfica local aparecerá aquí cuando se genere y valide el primer SVG. -->
+<p align="center">
+  <img width="98%" src="./assets/generated/contributions.svg" alt="Calendario de contribuciones en 3D (se genera diariamente)"/>
+</p>
 
 ## Aprendizaje y comunidad
 
