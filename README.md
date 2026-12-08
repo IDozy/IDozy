@@ -1,29 +1,56 @@
 <p align="center">
-  <img width="100%" src="./assets/header.svg" alt="Alex Huatay" />
+  <img width="100%" src="./assets/header.svg" alt="Alex Huatay"/>
 </p>
 
 <p align="center">
-  <strong>Software Development · Software Architecture · Robotics · Game Development</strong>
-  <br/>Cajamarca, Perú
+  <strong>Software Development · Software Architecture · Robotics · Game Development</strong><br/>
+  Cajamarca, Perú
 </p>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=IDozy&color=blueviolet&style=flat-square&label=VISITAS" alt="Visitas al perfil"/>
+  <a href="https://github.com/IDozy?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositorios-302b63?style=flat-square&amp;logo=github" alt="Repositorios"/></a>
+  <img src="https://komarev.com/ghpvc/?username=IDozy&amp;color=blueviolet&amp;style=flat-square&amp;label=VISITAS" alt="Visitas al perfil"/>
 </p>
 
 ## Sobre mí
 
-Desarrollador de software autodidacta, bachiller en Ingeniería de Sistemas, interesado en construir soluciones mantenibles y explorar la intersección entre software, hardware y simulación.
+Desarrollo soluciones de software con énfasis en arquitectura, mantenibilidad y automatización. También exploro la robótica, los sistemas interactivos y la simulación 3D.
 
-- Arquitectura hexagonal, Clean Architecture y DDD.
-- Aplicaciones web, bases de datos y automatización.
-- Robótica, inteligencia artificial y desarrollo de videojuegos.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Software Engineering**
+
+- Clean Architecture, DDD y arquitectura hexagonal.
+- Aplicaciones web, APIs y bases de datos.
+- Pruebas, control de versiones y despliegue.
+
+</td>
+<td width="50%" valign="top">
+
+**Research & Experiments**
+
+- Robótica e IoT.
+- Inteligencia artificial y asistentes de voz.
+- Desarrollo de videojuegos y simulación 3D.
+
+</td>
+</tr>
+</table>
 
 ## Stack tecnológico
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,ts,angular,react,nextjs,postgres&theme=dark" alt="Desarrollo de software"/><br/>
-  <img src="https://skillicons.dev/icons?i=git,linux,docker,vercel,cs,unity,godot,blender,arduino,py&theme=dark" alt="Herramientas y experimentación"/>
+  <strong>Backend &amp; Frontend</strong><br/>
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,angular,react,nextjs,php,laravel&amp;theme=dark&amp;perline=8" alt="Java, Spring, TypeScript, Angular, React, Next.js, PHP y Laravel"/>
+</p>
+<p align="center">
+  <strong>Databases, Infrastructure &amp; DevOps</strong><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,git,github,linux,docker,vercel&amp;theme=dark" alt="PostgreSQL, Git, GitHub, Linux, Docker y Vercel"/>
+</p>
+<p align="center">
+  <strong>Robotics &amp; Game Development</strong><br/>
+  <img src="https://skillicons.dev/icons?i=cs,unity,godot,blender,arduino,py&amp;theme=dark" alt="C#, Unity, Godot, Blender, Arduino y Python"/>
 </p>
 
 ## Proyectos en órbita
@@ -32,56 +59,77 @@ Desarrollador de software autodidacta, bachiller en Ingeniería de Sistemas, int
 <tr>
 <td width="50%" valign="top" align="center">
   <img width="100%" src="./assets/projects/starlight.svg" alt="StarlightLegacy"/>
-  <br/><strong>StarlightLegacy</strong><br/>
-  <sub>Exploración espacial y narrativa interactiva · NASA Space Apps 2026.</sub>
+  <br/><sub>Exploración espacial y narrativa interactiva · NASA Space Apps 2026.</sub>
   <br/><sub>Godot · Blender · Game Development</sub>
 </td>
 <td width="50%" valign="top" align="center">
   <img width="100%" src="./assets/projects/mimo.svg" alt="MIMO"/>
-  <br/><strong>MIMO</strong><br/>
-  <sub>Experimentación con robótica de escritorio, voz e inteligencia artificial.</sub>
+  <br/><sub>Experimentación con robótica de escritorio, voz e inteligencia artificial.</sub>
   <br/><sub>ESP32 · Arduino · Python</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-  <strong>Myrmecarium</strong><br/>
-  Simulación de colonias de hormigas y hábitats modulares en 3D.<br/>
-  <sub>Unity · C# · Simulación | En desarrollo</sub>
+<td width="50%" valign="top" align="center">
+  <img width="100%" src="./assets/projects/myrmecarium.svg" alt="Myrmecarium"/>
+  <br/><sub>Simulación de colonias de hormigas y hábitats modulares en 3D.</sub>
+  <br/><sub>Unity · C# · Simulación</sub>
 </td>
 <td width="50%" valign="top" align="center">
   <img width="100%" src="./assets/projects/experiencias.svg" alt="Experiencias Digitales"/>
-  <br/><strong>Experiencias Digitales</strong><br/>
-  <sub>Invitaciones digitales y experiencias interactivas.</sub>
-  <br/><sub>Next.js · TypeScript · PostgreSQL</sub>
+  <br/><sub>Invitaciones digitales y experiencias interactivas.</sub>
+  <br/><sub>React · TypeScript · Tailwind · Cloudinary</sub>
 </td>
 </tr>
 </table>
 
 ## GitHub Analytics
 
-<!-- Las tarjetas se generan únicamente con datos públicos. -->
 <p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IDozy&amp;theme=github_dark" alt="Historial de actividad pública"/>
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IDozy&amp;theme=github_dark" alt="Historial de actividad en GitHub"/>
 </p>
 <p align="center">
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IDozy&amp;theme=github_dark" alt="Lenguajes por repositorio"/>
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IDozy&amp;theme=github_dark" alt="Lenguajes por commit"/>
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=IDozy&amp;theme=github_dark&amp;utcOffset=-5" alt="Actividad por hora UTC-5"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IDozy&amp;theme=github_dark" alt="Lenguajes por repositorio"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=IDozy&amp;theme=github_dark" alt="Lenguajes por commit"/>
+</p>
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IDozy&amp;theme=github_dark" alt="Estadísticas de GitHub"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=IDozy&amp;theme=github_dark&amp;utcOffset=-5" alt="Actividad por hora UTC-5"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/IDozy?tab=overview#js-contribution-activity">Historial de contribuciones en GitHub</a>
 </p>
 
 ## Contribuciones en 3D
 
-[Consultar actividad de GitHub](https://github.com/IDozy?tab=overview#js-contribution-activity).
-
 <p align="center">
-  <img width="98%" src="./assets/generated/contributions.svg" alt="Calendario de contribuciones en 3D (se genera diariamente)"/>
+  <img width="100%" src="./profile-3d-contrib/profile-night-view.svg" alt="Calendario tridimensional de contribuciones a GitHub"/>
 </p>
 
 ## Aprendizaje y comunidad
 
-Participación en NASA Space Apps 2026 con StarlightLegacy. Interés continuo en arquitectura de software, simulación, robótica e inteligencia artificial.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**NASA Space Apps 2026**
+
+Participación con StarlightLegacy, una experiencia narrativa de exploración espacial.
+
+</td>
+<td width="50%" valign="top">
+
+**Aprendizaje continuo**
+
+Arquitectura de software, inteligencia artificial, robótica, simulación y gestión de proyectos.
+
+</td>
+</tr>
+</table>
+
+---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=8B949E&center=true&vCenter=true&width=500&lines=siempre+aprendiendo%2C+experimentando+y+construyendo" alt="Siempre aprendiendo, experimentando y construyendo"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=16&amp;pause=1500&amp;color=8B949E&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=siempre+aprendiendo%2C+experimentando+y+construyendo" alt="Siempre aprendiendo, experimentando y construyendo"/>
 </p>
+<p align="center"><sub>IDozy · Software &amp; Technology</sub></p>
