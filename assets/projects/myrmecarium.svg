@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="174" viewBox="0 0 700 174" role="img" aria-labelledby="title"><title id="title">Myrmecarium — Simulación de colonias</title><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1120"/><stop offset="1" stop-color="#192338"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#86e1d0" stroke-opacity=".055"/></pattern></defs><rect x="1" y="1" width="698" height="172" rx="11" fill="url(#bg)" stroke="#38465b"/><rect x="1" y="1" width="698" height="172" rx="11" fill="url(#grid)"/><rect x="26" y="24" width="25" height="3" rx="1.5" fill="#80d8cb"/><text x="26" y="48" fill="#80d8cb" font-family="monospace" font-size="12" letter-spacing="1.2">GAME DEVELOPMENT / SIMULATION</text><text x="26" y="91" font-family="Arial,sans-serif" font-size="31" font-weight="bold" fill="#f3f6fc">Myrmecarium</text><text x="27" y="121" font-family="Arial,sans-serif" font-size="17" fill="#b4c0d1">Simulación de colonias de hormigas</text><path d="M26 147h390" stroke="#38465b"/><g fill="#173b40" stroke="#80d8cb" stroke-opacity=".65" stroke-width="2"><rect x="488" y="25" width="172" height="125" rx="14"/><path d="M512 58 Q550 31 570 65 T628 66 Q649 90 618 112 T558 122 Q515 139 512 99Z" fill="none" stroke-width="12" stroke-opacity=".2"/><ellipse cx="530" cy="66" rx="24" ry="19"/><ellipse cx="613" cy="70" rx="26" ry="20"/><ellipse cx="574" cy="120" rx="29" ry="16"/><path d="M554 66h33M601 90l-20 16M551 111l-13-25" fill="none"/></g><g transform="translate(576 70)" stroke="#d7fff5" stroke-width="1.5" stroke-linecap="round" fill="#80d8cb"><ellipse cx="-8" cy="0" rx="5" ry="4"/><ellipse cx="0" cy="0" rx="4" ry="3"/><circle cx="7" cy="0" r="3"/><path d="M-3-2l-6-8M0-3v-9M3-2l6-7M-3 2l-6 8M0 3v9M3 2l6 7M9-1l5-5M9 1l5 5" fill="none"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230">
+<title>Myrmecarium</title>
+<defs>
+<radialGradient id="bg" cx="78%" cy="52%" r="71%"><stop stop-color="#65edb8" stop-opacity=".42"/><stop offset="1" stop-color="#101327" stop-opacity="0"/></radialGradient>
+<linearGradient id="lit" x2=".65" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#65edb8"/><stop offset="1" stop-color="#343568"/></linearGradient>
+</defs>
+<rect width="640" height="230" rx="18" fill="#0a1021"/>
+<rect width="640" height="230" rx="18" fill="url(#bg)"/>
+<g fill="#dbeafe" opacity=".4"><circle cx="21" cy="13" r="1"/><circle cx="194" cy="44" r="1.5"/><circle cx="540" cy="64" r="1"/><circle cx="73" cy="53" r="1.5"/><circle cx="419" cy="217" r="1"/><circle cx="592" cy="164" r="1.5"/><circle cx="125" cy="173" r="2"/><circle cx="298" cy="16" r="1"/><circle cx="471" cy="149" r="1.5"/><circle cx="350" cy="8" r="1.5"/><circle cx="523" cy="161" r="2"/><circle cx="229" cy="197" r="1.5"/><circle cx="402" cy="80" r="2"/><circle cx="575" cy="25" r="1"/><circle cx="108" cy="32" r="1.5"/><circle cx="454" cy="4" r="1"/><circle cx="627" cy="197" r="1.5"/><circle cx="160" cy="224" r="2"/><circle cx="506" cy="8" r="1.5"/><circle cx="39" cy="221" r="2"/><circle cx="212" cy="40" r="1"/><circle cx="558" cy="92" r="2"/><circle cx="264" cy="164" r="1.5"/><circle cx="437" cy="65" r="2"/><circle cx="610" cy="28" r="1"/><circle cx="143" cy="53" r="1.5"/></g>
+<path fill="#fff" d="M369 37l2 9 9 2-9 2-2 9-2-9-9-2 9-2ZM605 153l2 8 8 2-8 2-2 8-2-8-8-2 8-2Z"/>
+<g transform="translate(504 115) rotate(-30)">
+<path d="M-85 -49V49L0 98L85 49V-49L0 -98Z" fill="#112a35" stroke="#65edb8" stroke-width="3"/>
+<g fill="none" stroke="#87ffcf" stroke-width="5" stroke-linecap="round">
+<path d="M-8 0L-29 -39L-64 -42M0 0L2 -39L-12 -64M9 0L35 -32L61 -30M-8 0L-29 39L-64 42M0 0L2 39L-12 64M9 0L35 32L61 30M45 0L61 -17L78 -19M45 0L61 17L78 19"/>
+</g><g fill="url(#lit)"><ellipse cx="-40" rx="28" ry="21"/><ellipse rx="17" ry="13"/><circle cx="34" r="19"/></g></g>
+<g font-family="DejaVu Sans, sans-serif" font-weight="bold">
+<text x="30" y="92" font-size="18" letter-spacing="2" fill="#65edb8">COLONY SIMULATION</text>
+<text x="28" y="148" font-size="38" fill="#f8fafc">Myrmecarium</text>
+</g>
+</svg>
