@@ -10,12 +10,18 @@ I use domain-driven design and hexagonal architecture to keep business logic ind
 
 ## Tech Stack
 
-| Area | Technologies |
-| :--- | :--- |
-| Backend | Java, Spring, PHP, Laravel, Python |
-| Frontend | TypeScript, React, Next.js, Angular, Tailwind CSS |
-| Databases & DevOps | PostgreSQL, Linux, Docker, Vercel, Git, GitHub |
-| Robotics & game development | Arduino, ESP32, C#, Unity, Godot, Blender |
+<p align="center">
+  <strong>Backend &amp; Frontend</strong><br/>
+  <img src="https://skillicons.dev/icons?i=java,spring,ts,angular,react,nextjs,php,laravel&amp;theme=dark&amp;perline=8" alt="Java, Spring, TypeScript, Angular, React, Next.js, PHP, and Laravel"/>
+</p>
+<p align="center">
+  <strong>Databases, Infrastructure &amp; DevOps</strong><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,git,github,linux,docker,vercel&amp;theme=dark" alt="PostgreSQL, Git, GitHub, Linux, Docker, and Vercel"/>
+</p>
+<p align="center">
+  <strong>Robotics &amp; Game Development</strong><br/>
+  <img src="https://skillicons.dev/icons?i=cs,unity,godot,blender,arduino,py&amp;theme=dark" alt="C#, Unity, Godot, Blender, Arduino, and Python"/>
+</p>
 
 ## Projects in Orbit
 
